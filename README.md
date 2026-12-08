@@ -1,42 +1,56 @@
-### Hello there, I'm Dhinakar Rajarathinam
-(but you can also call me Derry)
+<h2>Hi, I'm Dhinakar Rajarathinam <sub>(call me Derry)</sub></h2>
 
-![Design & Development](https://play-lh.googleusercontent.com/vVJMnJMx86c1WGtUXc2yc7JBT6HtPeuXHZ1PyVJi3hoJsCBtfyU2-2qYmv-rvyvTLQ=w3840-h2160-rw)
+**R&D Design Engineer · MSc Cybersecurity, King's College London · London, UK**
 
-- 👀 I'm a IBM Certified Cybersecurity Analyst, Mobile Application Developer, and a UI/UX Designer.
-- 📙 Recently graduated from King's College London after pursuing a MSc in Cybersecurity.
-- 🌱 I’m most interested in Security, AI and rendering 3d environments on Blender.
-<img src="https://tryhackme-badges.s3.amazonaws.com/derryraja.png" alt="TryHackMe">
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=derryraja&show_icons=true&locale=en&layout=compact" alt="derryraja" /></p>
+I work where hardware, software and security meet: prototyping medical diagnostic devices, writing the Python that drives the test rigs, and building security tools in my own time.
 
+- 🔬 **R&D Design Engineer at Sapphiros**: prototyping molecular diagnostic devices, from SolidWorks design and laser welding through to test automation
+- 🐍 **Automation:** drove a Furness leak tester over its binary F-BUS protocol in Python and built a drag-and-drop app that turns test data into Excel reports
+- 🛡️ **Security:** MSc Cybersecurity (KCL, 2023) · ISC2 CC · IBM Cybersecurity Analyst · hands-on with Burp Suite, Metasploit, Nmap and Wireshark
+- 📱 **Mobile & design:** Flutter and Kotlin apps (Flutter developer intern, 10+ apps shipped), plus UI/UX work on Behance
 
+### 🎯 Hands-on security
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/derryraja_24" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="derryraja_24" height="20" width="30" /></a>
-<a href="https://linkedin.com/in/dhinakar-r/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dhinakar-r/" height="20" width="30" /></a>
-<a href="https://instagram.com/derry.jpeg" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="derry.raja" height="20" width="30" /></a>
-<a href="https://www.behance.net/derryraja" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="derryraja" height="20" width="30" /></a>
+<p>
+  <a href="https://derryraja.github.io/htb-dashboard/"><img src="https://raw.githubusercontent.com/derryraja/htb-dashboard/main/docs/card-mini.svg" alt="Hack The Box: recently completed boxes" width="460"></a>
+</p>
+<p>
+  <a href="https://tryhackme.com/p/derryraja"><img src="https://tryhackme-badges.s3.amazonaws.com/derryraja.png" alt="TryHackMe profile badge"></a>
 </p>
 
-<h3 align="left">Languages:</h3>
-<p align="left"> 
-  <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="30" height="30"/>  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="30" height="30"/> </a>
-  <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="30" height="30"/> </a> 
-  <a href="https://kotlinlang.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="30" height="30"/> </a>
-  <a href="https://dart.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="30" height="30"/> </a> </p>
-   
-  
-<h3 align="left">Tools:</h3>
-<p align="left"> 
-  <a href="https://flutter.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="30" height="30"/> </a>
-  <a href="https://www.blender.org/" target="_blank"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="30" height="30"/> </a>    
-  <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="30" height="30"/> </a> 
-  <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="30" height="30"/> </a>   
-  <a href="https://www.photoshop.com/en" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="30" height="30"/> </a> </p>
- 
-<!---
-derryraja/derryraja is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<sub>The Hack The Box card updates daily through a GitHub Action I built: <a href="https://github.com/derryraja/htb-dashboard">htb-dashboard</a></sub>
+
+### 🛠️ Selected work
+
+| Project | What it is |
+|---|---|
+| [**SecureTicketing**](https://github.com/derryraja/SecureTicketing) | Cryptographically protected QR ticketing for automatic fare collection (HMAC, AES-GCM, ECDSA/RSA-PSS, X.509), with an offline gate validator and a 24-attack test suite |
+| [**TapGuard**](https://github.com/derryraja/TapGuard) | Read-only macOS keylogger detector that flags keyboard event taps, input-monitoring permissions and suspicious persistence |
+| [**furness-controls-leakTest**](https://github.com/derryraja/furness-controls-leakTest) | Python control of an industrial leak tester over its binary protocol, logging results to Excel |
+| [**htb-dashboard**](https://github.com/derryraja/htb-dashboard) | A GitHub Actions pipeline that turns my Hack The Box stats into a live dashboard, keeping the API token in a secret |
+| [**jpmc-cybersec**](https://github.com/derryraja/jpmc-cybersec) | JPMorgan Chase cyber programme: payment-fraud analysis and a spam email classifier |
+| [**VirtualMouse**](https://github.com/derryraja/VirtualMouse) | Real-time, gesture-controlled mouse using OpenCV and MediaPipe hand tracking |
+
+### 🧰 Tech
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,kotlin,dart,flutter,androidstudio,linux,git,figma,blender,ps&perline=12" alt="Python, C, C++, Kotlin, Dart, Flutter, Android Studio, Linux, Git, Figma, Blender, Photoshop">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" alt="Nmap">
+  <img src="https://img.shields.io/badge/SolidWorks-DA291C?style=flat-square&logo=dassaultsystemes&logoColor=white" alt="SolidWorks">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+</p>
+
+### 🤝 Connect
+
+<p>
+  <a href="https://linkedin.com/in/dhinakar-r/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.behance.net/derryraja"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"></a>
+  <a href="https://tryhackme.com/p/derryraja"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
+  <a href="https://derryraja.github.io/htb-dashboard/"><img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box dashboard"></a>
+</p>
